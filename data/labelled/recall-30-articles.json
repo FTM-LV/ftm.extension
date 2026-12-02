@@ -1,0 +1,438 @@
+{
+ "about": "30 business-section articles fetched on 1-2 December 2026, read by hand. Each lists every Latvian registered entity the article body names in any way (brands included; the publisher itself, state institutions and foreign companies left out), and whether the detector found it: high (underlined pattern resolved), low (unquoted pattern resolved), missed. Teaser blocks of other articles on the same page were not counted. Pages are identified by the first 10 hex digits of the SHA-1 of their URL (the same id as in hits.jsonl).",
+ "articles": [
+  {
+   "site": "db.lv",
+   "page": "20a04b8035",
+   "companies": []
+  },
+  {
+   "site": "db.lv",
+   "page": "1aebc13e88",
+   "companies": [
+    {
+     "name": "Culligan (Culligan Latvia SIA)",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Poly Systems",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Condair",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Hydrox",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "db.lv",
+   "page": "0d0e37daf0",
+   "companies": [
+    {
+     "name": "Latvijas Mežu sertifikācijas padome (association)",
+     "found": "missed",
+     "reason": "association named without the word biedrība"
+    }
+   ]
+  },
+  {
+   "site": "db.lv",
+   "page": "7e525f7923",
+   "companies": [
+    {
+     "name": "airBaltic",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Latvijas Radio",
+     "found": "missed",
+     "reason": "brand without a legal form; now part of Latvijas sabiedriskais medijs (former name)"
+    },
+    {
+     "name": "TV3",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Rīgas lidosta",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "LETA",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "db.lv",
+   "page": "b82b70b258",
+   "companies": [
+    {
+     "name": "SIA Latvijas Zaļais punkts",
+     "found": "low",
+     "reason": "unquoted; resolved through the lower-case reading"
+    },
+    {
+     "name": "Schwenk (SCHWENK Latvija SIA)",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "db.lv",
+   "page": "a3ce637b72",
+   "companies": [
+    {
+     "name": "Euso",
+     "found": "missed",
+     "reason": "quoted brand without a legal form"
+    },
+    {
+     "name": "LVRTC",
+     "found": "missed",
+     "reason": "abbreviation of a state company"
+    }
+   ]
+  },
+  {
+   "site": "db.lv",
+   "page": "d8066ce4af",
+   "companies": [
+    {
+     "name": "airBaltic",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "lsm.lv",
+   "page": "a148ea101b",
+   "companies": [
+    {
+     "name": "SIA \"Rimi Latvia\"",
+     "found": "high"
+    },
+    {
+     "name": "SIA \"Defence Partnership Latvia\"",
+     "found": "high"
+    },
+    {
+     "name": "Patria (Patria Latvia SIA)",
+     "found": "missed",
+     "reason": "quoted brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "lsm.lv",
+   "page": "f873dd66bd",
+   "companies": [
+    {
+     "name": "Sadales tīkls",
+     "found": "missed",
+     "reason": "brand in a case ending (inflected), no legal form"
+    }
+   ]
+  },
+  {
+   "site": "lsm.lv",
+   "page": "e86a2e2f3f",
+   "companies": []
+  },
+  {
+   "site": "lsm.lv",
+   "page": "17546d2cc7",
+   "companies": [
+    {
+     "name": "Latvijas finieris",
+     "found": "missed",
+     "reason": "brand in a case ending (inflected), no legal form"
+    },
+    {
+     "name": "SIAPLG.EU",
+     "found": "missed",
+     "reason": "quoted name without a legal form"
+    },
+    {
+     "name": "Lights",
+     "found": "missed",
+     "reason": "written as sabiedrība \"Lights\" (generic word, no form)"
+    },
+    {
+     "name": "Re:Baltica",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "lsm.lv",
+   "page": "7af0d0e0ac",
+   "companies": []
+  },
+  {
+   "site": "delfi.lv",
+   "page": "a92c13af85",
+   "companies": [
+    {
+     "name": "Rīgas satiksme",
+     "found": "missed",
+     "reason": "quoted brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "delfi.lv",
+   "page": "18e9dcd33a",
+   "companies": [
+    {
+     "name": "AS \"Air Baltic Corporation\"",
+     "found": "high"
+    }
+   ]
+  },
+  {
+   "site": "delfi.lv",
+   "page": "70e085a8d6",
+   "companies": [
+    {
+     "name": "SIA \"Utrecht\"",
+     "found": "high"
+    },
+    {
+     "name": "Powerlynk",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "delfi.lv",
+   "page": "2a9993f8dd",
+   "companies": [
+    {
+     "name": "SIA \"ZAB Ellex Kļaviņš\"",
+     "found": "high"
+    }
+   ]
+  },
+  {
+   "site": "delfi.lv",
+   "page": "f1fd60df8d",
+   "companies": []
+  },
+  {
+   "site": "nra.lv",
+   "page": "5e2b99b7db",
+   "companies": []
+  },
+  {
+   "site": "nra.lv",
+   "page": "acb972a5e8",
+   "companies": []
+  },
+  {
+   "site": "nra.lv",
+   "page": "07a8a59e35",
+   "companies": [
+    {
+     "name": "Latvijas Televīzija",
+     "found": "missed",
+     "reason": "brand in a case ending (inflected), no legal form; now part of Latvijas sabiedriskais medijs (former name)"
+    }
+   ]
+  },
+  {
+   "site": "bnn.lv",
+   "page": "7be8ea2cc5",
+   "companies": [
+    {
+     "name": "SIA \"Alfor\"",
+     "found": "high"
+    },
+    {
+     "name": "SIA \"Klondaika\"",
+     "found": "high"
+    },
+    {
+     "name": "SIA \"Olympic Casino Latvia\"",
+     "found": "high"
+    },
+    {
+     "name": "LETA",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "bnn.lv",
+   "page": "023f913eb0",
+   "companies": [
+    {
+     "name": "DeskTime",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Draugiem Group",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "bnn.lv",
+   "page": "a6604988b5",
+   "companies": [
+    {
+     "name": "airBaltic",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "la.lv",
+   "page": "516103156d",
+   "companies": [
+    {
+     "name": "airBaltic",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "la.lv",
+   "page": "bd503ba1d8",
+   "companies": [
+    {
+     "name": "Durbes veltes",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Tērvetes vīni",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Līgatnes vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Elku vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Spilves vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Kužums Winery",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Zilver dzērienu darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Cremon vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Aizputes vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Kaimiņmuižas vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Tēviņkalna vīna darītava",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Mazburkas",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Latvijas Vīnkopju un vīndaru biedrība",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Biļešu serviss",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    },
+    {
+     "name": "Pullman Riga Old Town",
+     "found": "missed",
+     "reason": "brand without a legal form"
+    }
+   ]
+  },
+  {
+   "site": "la.lv",
+   "page": "da85b81d4a",
+   "companies": []
+  },
+  {
+   "site": "tvnet.lv",
+   "page": "5edb01d3fa",
+   "companies": []
+  },
+  {
+   "site": "tvnet.lv",
+   "page": "0059870ec9",
+   "companies": []
+  },
+  {
+   "site": "ir.lv",
+   "page": "9a760415a4",
+   "companies": [
+    {
+     "name": "SIA Ice Berry",
+     "found": "low",
+     "reason": "unquoted (photo caption)"
+    }
+   ]
+  },
+  {
+   "site": "ir.lv",
+   "page": "313fa25470",
+   "companies": [
+    {
+     "name": "SIA Quantrum",
+     "found": "low",
+     "reason": "unquoted (photo caption)"
+    }
+   ]
+  }
+ ]
+}

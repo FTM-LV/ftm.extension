@@ -106,8 +106,10 @@ screenshots do.
 ## Measurements
 
 [docs/detection.md](docs/detection.md) reports how often the detector is right
-on real pages. The labelled snippets behind those figures quote other
-publishers' pages and are not part of this repository; `tools/measure/` holds
+on real pages. The labelled hits behind those figures are in
+[data/labelled/](data/labelled/): short snippets (at most 200 characters) from
+public Latvian web pages, with people's names replaced by `[person]`, each
+with the detector's candidate and a hand-made label. `tools/measure/` holds
 the scripts that produced them, so the measurement can be repeated.
 
 ## Security

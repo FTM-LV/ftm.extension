@@ -419,8 +419,7 @@ entities with the same name). Labels:
   `fallback_label` and `former_label`.
 
 Every label other than `correct` has a reason. The result is
-`data/labelled/hits.jsonl` (kept locally: the snippets quote other
-publishers' pages, so the folder is not part of the repository): snippet (at most 200 characters, the hit in
+`data/labelled/hits.jsonl`: snippet (at most 200 characters, the hit in
 `[[…]]`, names of people replaced by `[person]`), site, page id (first 10 hex
 digits of the SHA-1 of the URL), the candidate, the simulated answers and the
 labels. Rules were changed after labelling (one-character names, a few
