@@ -141,6 +141,20 @@ describe('card', () => {
       assert.ok(!/":0[,}]/.test(json), `${scenario}: ${json}`);
     }
   });
+
+  test('given cards (answers saved from staging) are sent as they are, and resolve names their identity', async () => {
+    await control('/__dev/reset');
+    const given = { regcode: '40003032949', name: 'Akciju sabiedrība "Latvenergo"', type: 'PUBLIC_LIMITED_COMPANY_AS', status: 'REGISTERED', registered: '1991-10-08', terminated: null, address: 'Pulkveža Brieža iela 12, Rīga, LV-1010', nace: { code: '35.12', name: 'Elektroenerģijas ražošana no atjaunojamiem resursiem' }, financials: null, taxes: null };
+    await control('/__dev/config', { cards: { '40003032949': given } });
+    const card = await (await fetch(`${base}/api/v1/com/registry/records/40003032949/card`)).json();
+    assert.deepEqual(card, given);
+    const body = await (await post({ codes: ['40003032949'], names: [{ form: 'AS', name: 'Latvenergo' }] })).json();
+    const identity = Object.fromEntries(Object.entries(given).filter(([key]) => !['nace', 'financials', 'taxes'].includes(key)));
+    assert.deepEqual(body.companies['40003032949'], identity);
+    await control('/__dev/reset');
+    const generated = await (await fetch(`${base}/api/v1/com/registry/records/40003032949/card`)).json();
+    assert.equal(generated.financials.revenue, 949824000, 'a reset forgets the given cards');
+  });
 });
 
 describe('signing in and the account endpoints (sections 4 and 5)', () => {

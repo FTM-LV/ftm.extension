@@ -23,7 +23,10 @@
 //                       {"email": "…", "monitor": ["<regcode>"], "stop": ["<regcode>"]} as on the website
 //   GET  /__dev/oauth    grants: rotations, reuse detected, revoked
 //   POST /__dev/config  {"delayMs": 0, "limits": {"resolvePerMinute": 30, "cardPerMinute": 60,
-//                        "resolvePerDay": 2000, "cardPerDay": 1500}, "scenarios": {"<regcode>": "loss"}}
+//                        "resolvePerDay": 2000, "cardPerDay": 1500}, "scenarios": {"<regcode>": "loss"},
+//                        "cards": {"<regcode>": {card body}}}
+//                        `cards`: answer these companies with the given card bodies (and their
+//                        identity fields in resolve's `companies`), e.g. answers saved from staging
 //   POST /__dev/reset   faults, counters, request log and config back to the start
 //   GET  /__dev/requests the API requests received (method, path, selected headers, body)
 //
@@ -80,7 +83,16 @@ export function createDevServer(options = {}) {
       delayMs: options.delayMs || 0,
       limits: { ...DEFAULT_LIMITS },
       scenarios: {},
+      cards: {},
     };
+  }
+
+  /** resolve's `companies` entry: a given card's identity fields, or the generated ones. */
+  function companyOf(row) {
+    const given = state.cards[row.code];
+    if (!given) return identity(row);
+    const { regcode, name, type, status, registered, terminated, address } = given;
+    return { regcode, name, type, status, registered, terminated, address };
   }
 
   // --- matching (contract section 1, backend docs/browser-extension.md) ---------
@@ -113,7 +125,7 @@ export function createDevServer(options = {}) {
     for (const code of body.codes || []) {
       const row = isCompanyRegcode(code) ? register.byCode.get(code) : null;
       answer.codes[code] = row ? 'found' : 'not_found';
-      if (row) answer.companies[code] = identity(row);
+      if (row) answer.companies[code] = companyOf(row);
     }
     for (const entry of body.names || []) {
       const result = resolveName(entry.form, entry.name);
@@ -121,7 +133,7 @@ export function createDevServer(options = {}) {
       if (result.regcode) out.regcode = result.regcode;
       if (result.count) out.count = result.count;
       answer.names.push(out);
-      if (result.row) answer.companies[result.regcode] = identity(result.row);
+      if (result.row) answer.companies[result.regcode] = companyOf(result.row);
     }
     return answer;
   }
@@ -246,7 +258,7 @@ export function createDevServer(options = {}) {
     if (!/^\d{9,11}$/.test(raw)) return error(res, 400, 'invalid_registration_code');
     const row = register.byCode.get(raw);
     if (!row) return error(res, 404, 'not_found');
-    return send(res, 200, makeCard(row, state.scenarios), { 'Cache-Control': 'public, max-age=3600' });
+    return send(res, 200, state.cards[raw] || makeCard(row, state.scenarios), { 'Cache-Control': 'public, max-age=3600' });
   });
 
   function valid(body) {
@@ -281,6 +293,7 @@ export function createDevServer(options = {}) {
       if (input.delayMs !== undefined) state.delayMs = Number(input.delayMs) || 0;
       if (input.limits) Object.assign(state.limits, input.limits);
       if (input.scenarios) Object.assign(state.scenarios, input.scenarios);
+      if (input.cards) Object.assign(state.cards, input.cards);
       return send(res, 200, { ok: true, limits: state.limits, delayMs: state.delayMs });
     }
     if (url.pathname === '/__dev/reset' && req.method === 'POST') {

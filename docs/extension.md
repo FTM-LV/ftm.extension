@@ -585,7 +585,7 @@ Controls:
 curl -X POST localhost:8787/__dev/oauth -d '{"action":"auto","account":"monitor@example.com","workspace":"ws-monitor"}'  # decide without the consent page
 curl -X POST localhost:8787/__dev/oauth -d '{"action":"revoke","account":"monitor@example.com"}'   # as on the website
 curl -X POST localhost:8787/__dev/oauth -d '{"action":"expire"}'                                     # every access token expires
-curl -X POST localhost:8787/__dev/account -d '{"email":"monitor@example.com","plan":"free"}'        # also role, member:false, disabled:true
+curl -X POST localhost:8787/__dev/account -d '{"email":"monitor@example.com","plan":"free"}'        # also role, member:false, disabled:true, workspaceName
 curl -X POST localhost:8787/__dev/account -d '{"email":"monitor@example.com","monitor":["40003053029"]}'   # started on the website ("stop" stops)
 curl -X POST localhost:8787/__dev/account -d '{"email":"monitor@example.com","extLimits":{"perMinute":0}}' # a per-grant limit off (0)
 curl -X POST localhost:8787/__dev/fault -d '{"endpoint":"put","status":409,"code":"limit_reached","monitoring":{"used":10,"limit":10}}'
@@ -594,6 +594,7 @@ curl -X POST localhost:8787/__dev/fault -d '{"endpoint":"resolve","status":429,"
 curl -X POST localhost:8787/__dev/fault -d '{"endpoint":"resolve","status":503,"code":"name_lookup_unavailable","retryAfter":60,"times":3}'
 curl -X POST localhost:8787/__dev/fault -d '{"endpoint":"card","status":500,"code":"db_error"}'
 curl -X POST localhost:8787/__dev/config -d '{"delayMs":3000,"scenarios":{"40003053029":"loss"},"limits":{"resolvePerMinute":0}}'
+curl -X POST localhost:8787/__dev/config -d '{"cards":{"40003032949":{…a card body…}}}'   # answer as given (card and resolve's identity fields), e.g. saved staging answers
 curl -X POST localhost:8787/__dev/reset
 curl localhost:8787/__dev/requests     # what the extension sent
 ```

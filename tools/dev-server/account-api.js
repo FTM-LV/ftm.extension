@@ -415,6 +415,7 @@ button.secondary{background:#fff;color:#24292f;border-color:#6e7781}button:focus
           ws.limit = PLANS[input.plan].limit;
         }
         if (input.role) ws.role = input.role;
+        if (typeof input.workspaceName === 'string') ws.name = input.workspaceName;
         if (typeof input.member === 'boolean') ws.members = input.member;
         if (input.limit !== undefined) ws.limit = input.limit;
         // Companies started or stopped on the website: the list's ETag and `me`'s count follow.
