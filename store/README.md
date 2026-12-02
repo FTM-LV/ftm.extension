@@ -52,3 +52,7 @@ What is real and what is not:
 - The side panel is Chrome's own UI, so scenes 2, 4 and 5 show the panel's
   page (opened as a tab, 380 px wide) beside the page at the width it keeps
   while the panel is open, divided by a plain line. No browser frame is drawn.
+
+`listing.md` holds the texts entered in the developer dashboard: the description in
+both languages, the reasons given for each permission, the data-use answers and the
+notes for the reviewer. The store item's id is `mdhhjfckehdodchehkinbfnofblgegcl`.
