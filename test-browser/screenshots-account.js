@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// Screenshots of the signed-in side, for review and for the store listing,
-// into .local/screens/account/: the panel signed out, signing in, every
-// notice, each account type, the changes, own sites, the card's monitoring
-// states and the two underlines, in Latvian and English, light and dark where
-// colours matter. Dev build, dev server (its test accounts), fixture pages.
+// Screenshots of the signed-in side, for review (the store's images are made
+// by store-assets.js), into .local/screens/account/: the panel signed out,
+// signing in, every notice, each account type, the changes, own sites, the
+// card's monitoring states and the two underlines, in Latvian and English,
+// light and dark where colours matter. Dev build, dev server (its test
+// accounts), fixture pages.
 //
 //   node test-browser/screenshots-account.js [only-this-name ...]
 

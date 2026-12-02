@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Screenshots of the card and the panel in every state, for review and for
-// the store listing, into .local/screens/. Uses the dev build, the dev API
-// (generated figures, except Latvenergo's, which are the contract's staging
-// values) and the fixture pages.
+// Screenshots of the card and the panel in every state, for review, into
+// .local/screens/ (the store's images are made by store-assets.js). Uses the
+// dev build, the dev API (generated figures, except Latvenergo's, which are
+// the contract's staging values) and the fixture pages.
 //
 //   node test-browser/screenshots.js [only-this-name ...]
 

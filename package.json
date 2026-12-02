@@ -22,6 +22,7 @@
     "screenshots:account": "node test-browser/screenshots-account.js",
     "check:pages": "node test-browser/real-pages.js",
     "check:staging": "node test-browser/staging.js",
+    "store:assets": "node test-browser/store-assets.js",
     "measure:fetch": "node tools/measure/fetch.js --out .local/fetched --cap 400 --list",
     "measure:hits": "node tools/measure/run.js hits",
     "measure:sites": "node tools/measure/run.js sites",

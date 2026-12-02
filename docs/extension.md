@@ -752,6 +752,12 @@ ambiguous name), `responses.json` (every request and answer) and
 `compare.txt` (the real answers beside the dev server's) to
 `.local/screens/staging/`. A run makes about 13 requests.
 
+`npm run store:assets` makes the Chrome Web Store graphics in `store/` (see
+`store/README.md`): the signed-out scenes with the staging build against the
+staging API in the same way (4 requests), the signed-in scene with the dev
+build and the dev server's example account, which is given the staging
+answers of the same run so that every figure shown is real.
+
 `npm run check:pages` runs the dev build over a sample of the pages saved in
 `.local/` (news, the official gazette, company sites) and prints, per page,
 the companies found, what was underlined, the time spent reading the text and

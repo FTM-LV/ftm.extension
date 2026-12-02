@@ -79,6 +79,7 @@ npm run test:browser   # browser tests with Chrome for Testing
 npm run screenshots    # .local/screens/
 npm run screenshots:account   # the signed-in states, .local/screens/account/
 npm run check:staging  # the staging build against the real staging API, about 13 requests
+npm run store:assets   # the Chrome Web Store graphics in store/ (store/README.md), 4 requests to staging
 ```
 
 The dev server answers from a register name list in `.local/names.tsv`, which
@@ -99,6 +100,7 @@ screenshots do.
 | `src/_locales/` | Latvian and English texts |
 | `tools/` | Build, dev server, icon maker, detector measurements |
 | `test/` | Unit tests; `test-browser/` browser tests and screenshots |
+| `store/` | The Chrome Web Store graphics, made by `npm run store:assets` |
 | `docs/` | The API contract, the detector, and how the extension works |
 
 ## Measurements
