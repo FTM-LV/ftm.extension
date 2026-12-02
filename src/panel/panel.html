@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FTM</title>
+  <link rel="stylesheet" href="panel.css">
+  <script type="module" src="panel.js"></script>
+</head>
+<body>
+  <!-- Every text is written by panel.js in the chosen language. -->
+  <header class="top">
+    <span class="top-logo" id="logo"></span>
+    <h1 class="top-title" id="title"></h1>
+  </header>
+  <form class="search" id="search" role="search" novalidate>
+    <label class="search-label" for="q" id="search-label"></label>
+    <div class="search-row">
+      <input class="search-input" id="q" name="q" type="search" autocomplete="off" spellcheck="false" aria-describedby="search-hint">
+      <button class="button button--primary" id="search-button" type="submit"></button>
+    </div>
+    <p class="hint" id="search-hint"></p>
+  </form>
+  <section class="lookup" id="lookup" hidden aria-labelledby="lookup-title"></section>
+  <main class="list" id="list" aria-labelledby="title"></main>
+  <section class="changes" id="changes" hidden></section>
+  <section class="account" id="account" aria-labelledby="account-title"></section>
+  <details class="settings" id="settings"></details>
+  <footer class="privacy" id="privacy"></footer>
+</body>
+</html>

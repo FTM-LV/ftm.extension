@@ -1,0 +1,1114 @@
+{
+  "extName": {
+    "message": "FTM — Latvian company lookup",
+    "description": "Extension name in the store and in Chrome."
+  },
+  "extDescription": {
+    "message": "Recognises Latvian companies on the page you are reading and shows their status, address, annual figures and taxes.",
+    "description": "Store and Chrome description, at most 132 characters."
+  },
+  "actionTitle": {
+    "message": "FTM: find the companies on this page",
+    "description": "Tooltip of the toolbar icon."
+  },
+  "actionTitleCount_one": {
+    "message": "FTM: $COUNT$ company on this page",
+    "description": "Tooltip of the toolbar icon with a count (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "actionTitleCount_other": {
+    "message": "FTM: $COUNT$ companies on this page",
+    "description": "Tooltip of the toolbar icon with a count (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "menuSearch": {
+    "message": "Search in FTM",
+    "description": "Right-click menu item for selected text."
+  },
+  "regcodeLabel": {
+    "message": "Reg. no.",
+    "description": "Before a registration number on the card."
+  },
+  "address": {
+    "message": "Address",
+    "description": "Card: address label."
+  },
+  "industry": {
+    "message": "Industry",
+    "description": "Card: industry label."
+  },
+  "statusRegistered": {
+    "message": "Registered",
+    "description": "Card: active company, no date known."
+  },
+  "statusRegisteredOn": {
+    "message": "Registered on $DATE$",
+    "description": "Card: active company with its registration date.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "08.10.1991."
+      }
+    }
+  },
+  "statusRemoved": {
+    "message": "Removed from the register",
+    "description": "Card: removed company, no date known."
+  },
+  "statusRemovedOn": {
+    "message": "Removed from the register on $DATE$",
+    "description": "Card: removed company with the date.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "08.10.1991."
+      }
+    }
+  },
+  "annualReport": {
+    "message": "Annual report",
+    "description": "Card: financial section heading, followed by the year."
+  },
+  "revenue": {
+    "message": "Net turnover",
+    "description": "Card figure."
+  },
+  "netProfit": {
+    "message": "Net profit",
+    "description": "Card figure; a loss is shown as a negative amount."
+  },
+  "totalAssets": {
+    "message": "Total assets",
+    "description": "Card figure."
+  },
+  "equity": {
+    "message": "Equity",
+    "description": "Card figure."
+  },
+  "employees": {
+    "message": "Employees",
+    "description": "Card figure: average employees in the annual report."
+  },
+  "netMargin": {
+    "message": "Net profit margin",
+    "description": "Card ratio."
+  },
+  "roe": {
+    "message": "Return on equity (ROE)",
+    "description": "Card ratio."
+  },
+  "equityRatio": {
+    "message": "Equity ratio",
+    "description": "Card ratio."
+  },
+  "currentRatio": {
+    "message": "Current ratio",
+    "description": "Card ratio."
+  },
+  "qualityNote": {
+    "message": "The amounts in the $YEAR$ annual report were probably filed in the wrong rounding unit (thousands of euros instead of euros, for example), so they are not shown here.",
+    "description": "Card: note in place of amounts whose unit is in doubt.",
+    "placeholders": {
+      "year": {
+        "content": "$1",
+        "example": "2025"
+      }
+    }
+  },
+  "qualityLink": {
+    "message": "See the company page",
+    "description": "Card: link after the quality note."
+  },
+  "taxesPaid": {
+    "message": "Taxes paid",
+    "description": "Card: tax section heading, followed by the year."
+  },
+  "vidEmployees": {
+    "message": "Employees (VID): $COUNT$",
+    "description": "Card: VID's average employees, shown when the annual report has none.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "cardLoading": {
+    "message": "Loading the figures…",
+    "description": "Card: while the card endpoint answers."
+  },
+  "cardRateLimited": {
+    "message": "Too many requests. Try again later.",
+    "description": "Card error."
+  },
+  "cardRateLimitedUntil": {
+    "message": "Too many requests. Try again $AFTER$.",
+    "description": "Card error; AFTER is \"pēc 2 minūtēm\" / \"in 2 minutes\".",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "cardNotFound": {
+    "message": "FTM has no card for this company.",
+    "description": "Card error: 404."
+  },
+  "cardUnavailable": {
+    "message": "FTM is temporarily unavailable; the figures could not be loaded.",
+    "description": "Card error: 503, 500 or no connection."
+  },
+  "cardError": {
+    "message": "The figures could not be loaded.",
+    "description": "Card error: anything else."
+  },
+  "openInFtm": {
+    "message": "Open in FTM",
+    "description": "Card action: the company page."
+  },
+  "monitor": {
+    "message": "Monitor",
+    "description": "Card action: start monitoring on ftm.lv."
+  },
+  "monitored": {
+    "message": "Monitored",
+    "description": "Card and panel: the workspace monitors this company individually."
+  },
+  "monitoredGroup": {
+    "message": "Monitored in a group",
+    "description": "Card and panel: monitored only through a monitoring group."
+  },
+  "monitorStarting": {
+    "message": "Starting…",
+    "description": "Card: while Monitor is being saved."
+  },
+  "monitorStop": {
+    "message": "Stop monitoring",
+    "description": "Card: stop individual monitoring."
+  },
+  "monitorStopShort": {
+    "message": "Stop",
+    "description": "Card: the visible label of the stop button beside \"Monitored\"; its accessible name is monitorStopNamed."
+  },
+  "monitorStopNamed": {
+    "message": "Stop monitoring $NAME$",
+    "description": "Accessible name of the stop button.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "AS \"Latvenergo\""
+      }
+    }
+  },
+  "monitorStopping": {
+    "message": "Stopping…",
+    "description": "Card: while Stop is being saved."
+  },
+  "monitorStopped": {
+    "message": "Monitoring stopped.",
+    "description": "Read by screen readers after Stop."
+  },
+  "monitorGroupNote": {
+    "message": "A monitoring group of your workspace follows it; groups are managed on the FTM website.",
+    "description": "Card: under a company monitored through a group."
+  },
+  "manageOnFtm": {
+    "message": "Manage on FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "monitorLimit_one": {
+    "message": "Your plan can monitor $COUNT$ company, and it is already in use.",
+    "description": "Card: 409 limit_reached (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "monitorLimit_other": {
+    "message": "Your plan can monitor $COUNT$ companies, and all of them are in use.",
+    "description": "Card: 409 limit_reached (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "monitorLimitNoNumber": {
+    "message": "Your plan’s monitoring allowance is used up.",
+    "description": "Card: 409 limit_reached without the allowance."
+  },
+  "seePlans": {
+    "message": "See plans",
+    "description": "Link to the plans page."
+  },
+  "monitorByGroup": {
+    "message": "A monitoring group follows this company; change that on the FTM website.",
+    "description": "Card: 409 monitored_by_group after Stop."
+  },
+  "monitorRateLimited": {
+    "message": "Too many requests; monitoring was not changed. Try again later.",
+    "description": "Card: 429."
+  },
+  "monitorRateLimitedAfter": {
+    "message": "Too many requests; monitoring was not changed. Try again $AFTER$.",
+    "description": "Card: 429 with the wait.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "monitorUnavailable": {
+    "message": "FTM is temporarily unavailable; monitoring was not changed.",
+    "description": "Card: 5xx or no connection."
+  },
+  "monitorSignedOut": {
+    "message": "Your FTM sign-in has ended; monitoring was not changed.",
+    "description": "Card: the session ended during the click."
+  },
+  "monitorForbidden": {
+    "message": "Your role in this workspace does not allow changing monitoring.",
+    "description": "Card: 403 forbidden."
+  },
+  "monitorNotFound": {
+    "message": "FTM does not know this company.",
+    "description": "Card: 404."
+  },
+  "monitorError": {
+    "message": "Monitoring could not be changed. Try again.",
+    "description": "Card: any other error."
+  },
+  "opensNewTab": {
+    "message": "opens in a new tab",
+    "description": "Read by screen readers after a link."
+  },
+  "panelTitle": {
+    "message": "Companies on this page",
+    "description": "Side panel heading."
+  },
+  "searchLabel": {
+    "message": "Search FTM",
+    "description": "Label of the search field."
+  },
+  "searchPlaceholder": {
+    "message": "Number or SIA “Name”",
+    "description": "Search field placeholder."
+  },
+  "searchButton": {
+    "message": "Search",
+    "description": "Search button."
+  },
+  "searchHint": {
+    "message": "A registration number or a legal form with a name is looked up here; any other text, a person’s name too, opens the search on ftm.lv.",
+    "description": "Under the search field."
+  },
+  "lookupTitle": {
+    "message": "Search result",
+    "description": "Heading of the search result box."
+  },
+  "lookupClose": {
+    "message": "Close the search result",
+    "description": "Accessible name of the close button."
+  },
+  "lookupBusy": {
+    "message": "Looking up “$QUERY$”…",
+    "description": "While a search runs.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "lookupNotFound": {
+    "message": "No company in the register has this number or name. “$QUERY$” is open in the FTM search in a new tab.",
+    "description": "Search result: not a known company.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "lookupOpened": {
+    "message": "“$QUERY$” is open in the FTM search in a new tab.",
+    "description": "Search result: plain text went to the FTM search.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "summaryCount_one": {
+    "message": "$COUNT$ company found on this page",
+    "description": "Panel summary (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "summaryCount_other": {
+    "message": "$COUNT$ companies found on this page",
+    "description": "Panel summary (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "summaryNoneExact": {
+    "message": "No company could be identified for certain",
+    "description": "Panel summary when only names shared by several companies were found."
+  },
+  "autoOnNote": {
+    "message": "FTM runs automatically on $SITE$.",
+    "description": "Under the summary on an automatic site.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "autoContentNote": {
+    "message": "FTM runs automatically on $SITE$ and reads the page’s content, not its header, menus and footer. To check the whole page, click the FTM icon.",
+    "description": "Under the summary on an automatic site, when only the content was read.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "truncatedNote": {
+    "message": "The page is very long or names very many companies; the first ones found are shown.",
+    "description": "Notice when the detector hit a limit."
+  },
+  "groupPage": {
+    "message": "Recognised on the page",
+    "description": "Group heading: underlined companies."
+  },
+  "groupMentioned": {
+    "message": "Also mentioned",
+    "description": "Group heading: names without quotes answered exact."
+  },
+  "groupMentionedNote": {
+    "message": "Named without quotes, so not underlined in the text.",
+    "description": "Under the \"also mentioned\" heading."
+  },
+  "groupRemoved": {
+    "message": "Removed from the register",
+    "description": "Group heading: names matching a removed company."
+  },
+  "groupRemovedNote": {
+    "message": "The name matches a company that is no longer in the register.",
+    "description": "Under the \"removed\" heading."
+  },
+  "groupAmbiguous": {
+    "message": "Several with this name",
+    "description": "Group heading: names several companies have."
+  },
+  "groupSite": {
+    "message": "This website",
+    "description": "Group heading: companies named only in the site's header, menus or footer."
+  },
+  "groupSiteNote": {
+    "message": "Named only in the site’s header, menus or footer, not in the page’s content.",
+    "description": "Under the \"this website\" heading."
+  },
+  "ambiguousCount_one": {
+    "message": "$COUNT$ company with this name",
+    "description": "Row text (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "ambiguousCount_other": {
+    "message": "$COUNT$ companies with this name",
+    "description": "Row text (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "searchInFtm": {
+    "message": "Search in FTM",
+    "description": "Link to the FTM search."
+  },
+  "mentions_one": {
+    "message": "mentioned $COUNT$ time",
+    "description": "Row: how often the company is on the page (singular form; shown from 2 up).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mentions_other": {
+    "message": "mentioned $COUNT$ times",
+    "description": "Row: how often the company is on the page (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "showOnPage": {
+    "message": "Show on the page",
+    "description": "Button that scrolls to the first underline."
+  },
+  "notScannedTitle": {
+    "message": "This page has not been checked yet",
+    "description": "Panel state."
+  },
+  "notScannedText": {
+    "message": "Click the FTM icon in the toolbar to find the companies on this page. If you can’t see the icon, it is in the Extensions menu (the puzzle piece).",
+    "description": "Panel state."
+  },
+  "notScannedSearch": {
+    "message": "You can also search above, or select text on the page and choose “Search in FTM” from the right-click menu.",
+    "description": "Panel state."
+  },
+  "unreadableTitle": {
+    "message": "FTM can’t read this page",
+    "description": "Panel state: browser pages, the Web Store."
+  },
+  "unreadableText": {
+    "message": "Chrome does not let extensions read its own pages or the Chrome Web Store. You can still look a company up with the search above.",
+    "description": "Panel state."
+  },
+  "autoOffTitle": {
+    "message": "Automatic checking is off for $SITE$",
+    "description": "Panel state.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "autoOffText": {
+    "message": "Click the FTM icon to check this page, or turn the site back on in Settings.",
+    "description": "Panel state."
+  },
+  "scanningTitle": {
+    "message": "Looking for companies…",
+    "description": "Panel state."
+  },
+  "emptyTitle": {
+    "message": "No companies found on this page",
+    "description": "Panel state."
+  },
+  "emptyContentTitle": {
+    "message": "No companies found in this page’s content",
+    "description": "Panel state: nothing in the content, but a company in the site's header, menus or footer (listed below)."
+  },
+  "emptyText": {
+    "message": "FTM recognises a Latvian company when the text has:",
+    "description": "Panel state, followed by three examples."
+  },
+  "emptyExampleCode": {
+    "message": "its registration number, such as 40003032949",
+    "description": "Example."
+  },
+  "emptyExampleQuoted": {
+    "message": "a legal form and the name in quotes: SIA “Name”",
+    "description": "Example."
+  },
+  "emptyExampleAfter": {
+    "message": "the name in quotes, then the form: “Name” AS",
+    "description": "Example."
+  },
+  "emptySearch": {
+    "message": "Brand names written without a legal form (airBaltic, for example) are not recognised, but you can search for them.",
+    "description": "Panel state."
+  },
+  "emptySearchButton": {
+    "message": "Search for a company",
+    "description": "Button that moves to the search field."
+  },
+  "errorRateLimitedTitle": {
+    "message": "Too many requests",
+    "description": "Panel error title: 429."
+  },
+  "errorRateLimited": {
+    "message": "FTM has had too many requests from your network. Try again later.",
+    "description": "Panel error: 429 without a time."
+  },
+  "errorRateLimitedAfter": {
+    "message": "FTM has had too many requests from your network. Try again $AFTER$.",
+    "description": "Panel error: 429.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "errorUnavailableTitle": {
+    "message": "FTM is temporarily unavailable",
+    "description": "Panel error title: 503, 500."
+  },
+  "errorUnavailable": {
+    "message": "Companies cannot be checked right now. Try again in a moment.",
+    "description": "Panel error."
+  },
+  "errorUnavailableAfter": {
+    "message": "Companies cannot be checked right now. Try again $AFTER$.",
+    "description": "Panel error.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "errorNamesUnavailable": {
+    "message": "FTM can’t check company names for a short while; registration numbers still work.",
+    "description": "Panel notice: 503 name_lookup_unavailable."
+  },
+  "errorNetworkTitle": {
+    "message": "Can’t reach FTM",
+    "description": "Panel error title: no connection."
+  },
+  "errorNetwork": {
+    "message": "Check your internet connection and try again.",
+    "description": "Panel error."
+  },
+  "errorGeneric": {
+    "message": "Something went wrong. Try again.",
+    "description": "Panel error: anything else."
+  },
+  "tryAgain": {
+    "message": "Try again",
+    "description": "Button."
+  },
+  "settingsTitle": {
+    "message": "Settings",
+    "description": "Settings section."
+  },
+  "settingsLanguage": {
+    "message": "Language",
+    "description": "Settings: language."
+  },
+  "settingsPage": {
+    "message": "On pages",
+    "description": "Settings: page marks."
+  },
+  "settingsUnderline": {
+    "message": "Underline recognised companies",
+    "description": "Settings: underline on or off."
+  },
+  "settingsMarkMonitored": {
+    "message": "On sites where FTM runs by itself, mark companies you monitor with a solid green line",
+    "description": "Settings, signed in: the monitored underline."
+  },
+  "settingsMarkMonitoredHint": {
+    "message": "A page’s own scripts can see this line, so it is drawn only there. On other pages only the card and this panel show which companies you monitor.",
+    "description": "Settings: under the monitored-mark checkbox."
+  },
+  "settingsAuto": {
+    "message": "Runs automatically on",
+    "description": "Settings: automatic sites."
+  },
+  "settingsAutoHint": {
+    "message": "On other pages FTM looks for companies only when you click the FTM icon.",
+    "description": "Settings hint."
+  },
+  "privacyLine": {
+    "message": "Only the company numbers and names found on a page are sent to FTM, never the page address or its text.",
+    "description": "Privacy line at the bottom of the panel."
+  },
+  "privacyLink": {
+    "message": "Privacy",
+    "description": "Link to the privacy notice."
+  },
+  "privacySignedInTitle": {
+    "message": "What is sent when you are signed in",
+    "description": "Signed in: the summary of the privacy details under the privacy line."
+  },
+  "privacySignedIn1": {
+    "message": "The company numbers and names found on a page go to FTM exactly as without an account: no sign-in token, nothing added.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn2": {
+    "message": "The companies your workspace monitors are fetched as one list and matched in this browser, so FTM does not learn which pages you read.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn3": {
+    "message": "Only the number of a company you start or stop monitoring is sent with your account.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedInCheck": {
+    "message": "While the panel is open and you are using the browser, it checks your sign-in with FTM about every 20 seconds: only the sign-in itself is sent, nothing about the pages you read.",
+    "description": "Privacy details, signed in: the open panel's account check."
+  },
+  "privacySignedIn4": {
+    "message": "Your sign-in, your account’s details and the monitored list are kept in this browser, out of reach of web pages, and deleted when you sign out.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn5": {
+    "message": "On sites where FTM runs by itself, a page’s own scripts can see the green line under companies you monitor; you can turn it off in Settings.",
+    "description": "Privacy details, signed in."
+  },
+  "accountTitle": {
+    "message": "FTM account",
+    "description": "Panel section heading."
+  },
+  "signInWhy1": {
+    "message": "Sign in to monitor companies straight from the card and see which ones you already monitor.",
+    "description": "Signed out, first line of what signing in adds."
+  },
+  "signInWhy2": {
+    "message": "With Monitor and higher, also their latest changes and your own sites where FTM runs by itself.",
+    "description": "Signed out, second line."
+  },
+  "signIn": {
+    "message": "Sign in",
+    "description": "Button (the website's word)."
+  },
+  "signingIn": {
+    "message": "Finish signing in in the FTM window…",
+    "description": "While Chrome's sign-in window is open."
+  },
+  "signOut": {
+    "message": "Sign out",
+    "description": "Button (the website's word)."
+  },
+  "signingOut": {
+    "message": "Signing out…",
+    "description": "While signing out."
+  },
+  "noticeCancelled": {
+    "message": "Sign-in was cancelled: the window was closed before it finished.",
+    "description": "Notice: the person closed the sign-in window."
+  },
+  "noticeDenied": {
+    "message": "Access was not allowed, so nothing was connected.",
+    "description": "Notice: refused on the consent page."
+  },
+  "noticeUnavailable": {
+    "message": "FTM could not be reached. Try signing in again in a moment.",
+    "description": "Notice: FTM did not answer during sign-in."
+  },
+  "noticeError": {
+    "message": "Sign-in did not finish. Try again.",
+    "description": "Notice: any other sign-in failure."
+  },
+  "noticeRevoked": {
+    "message": "You are signed out: the connection was removed on the FTM website or is no longer valid.",
+    "description": "Notice: token revoked or expired."
+  },
+  "noticeAccessLost": {
+    "message": "You are signed out: your account no longer has access to that workspace.",
+    "description": "Notice: 403 workspace_access_lost."
+  },
+  "noticeSignedOut": {
+    "message": "You are signed out of FTM in this browser.",
+    "description": "Notice: after the person's own sign-out."
+  },
+  "dismiss": {
+    "message": "Dismiss",
+    "description": "Accessible name of a notice's close button."
+  },
+  "accountWorkspace": {
+    "message": "Workspace",
+    "description": "Account: label."
+  },
+  "accountPlan": {
+    "message": "Plan",
+    "description": "Account: label."
+  },
+  "planFree": {
+    "message": "Free",
+    "description": "The free plan's name, as the website writes it (billing.planNames.free); FTM sends the English \"Free\"."
+  },
+  "accountMonitored": {
+    "message": "Monitored",
+    "description": "Account: label of the allowance used."
+  },
+  "accountUsage": {
+    "message": "$USED$ of $LIMIT$ companies",
+    "description": "Account: allowance used.",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12"
+      },
+      "limit": {
+        "content": "$2",
+        "example": "250"
+      }
+    }
+  },
+  "accountUsageUnlimited_one": {
+    "message": "$COUNT$ company, unlimited",
+    "description": "Account: no allowance (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "accountUsageUnlimited_other": {
+    "message": "$COUNT$ companies, unlimited",
+    "description": "Account: no allowance (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "accountReadOnly": {
+    "message": "Your role in this workspace lets you see monitoring but not change it.",
+    "description": "Account: a member without monitoring rights."
+  },
+  "accountNoMonitoring": {
+    "message": "Your role in this workspace does not include its monitoring.",
+    "description": "Account: a member who may not see monitoring (me.monitoring is null)."
+  },
+  "monitorPlanRequired": {
+    "message": "The workspace’s plan does not include monitoring.",
+    "description": "Card: 403 plan_required on Monitor or Stop."
+  },
+  "accountProblem": {
+    "message": "FTM cannot be reached right now; what you see here may not be the latest.",
+    "description": "Account: refresh failed."
+  },
+  "accountManage": {
+    "message": "Monitoring on FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "accountConnected": {
+    "message": "The connection is listed on your FTM account page under connected applications, where it can also be removed.",
+    "description": "Account: where the grant shows on the website."
+  },
+  "accountPage": {
+    "message": "Account page",
+    "description": "Link to the account page."
+  },
+  "changesTitle": {
+    "message": "Changes in monitored companies",
+    "description": "Panel section heading."
+  },
+  "changesNew_one": {
+    "message": "$COUNT$ new",
+    "description": "Unseen changes (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "changesNew_other": {
+    "message": "$COUNT$ new",
+    "description": "Unseen changes (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "changesNewMore": {
+    "message": "$COUNT$+ new",
+    "description": "Unseen changes when there may be more than were fetched.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "20"
+      }
+    }
+  },
+  "changesNewLabel": {
+    "message": "new",
+    "description": "Tag on an unseen change."
+  },
+  "changesEmpty": {
+    "message": "No changes yet. FTM reports only new changes after monitoring starts.",
+    "description": "Changes: none."
+  },
+  "changesLoading": {
+    "message": "Loading changes…",
+    "description": "Changes: loading."
+  },
+  "changesFailed": {
+    "message": "The changes could not be loaded. They will show when FTM is reachable again.",
+    "description": "Changes: error."
+  },
+  "changesAll": {
+    "message": "All changes on FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "changesDetected": {
+    "message": "Detected $WHEN$",
+    "description": "When FTM found the change, Riga time.",
+    "placeholders": {
+      "when": {
+        "content": "$1",
+        "example": "1 Dec 2026, 09:30"
+      }
+    }
+  },
+  "changesLocked": {
+    "message": "Changes in your monitored companies show here with Monitor and higher.",
+    "description": "Free plan: one quiet line instead of the changes."
+  },
+  "ownSiteTitle": {
+    "message": "Always run on $HOST$",
+    "description": "Switch for the current site.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "ownSiteHint": {
+    "message": "FTM checks every page of this site by itself (its content, not the header, menus and footer). Switching it on, Chrome asks your permission for this one site.",
+    "description": "Under the switch."
+  },
+  "ownSiteLocked": {
+    "message": "Your own automatic sites come with Monitor and higher.",
+    "description": "Free plan: under the locked switch."
+  },
+  "ownSiteFull": {
+    "message": "You already have 50 sites. Remove one in Settings to add this one.",
+    "description": "The cap is reached."
+  },
+  "ownSiteRefused": {
+    "message": "Chrome’s permission was not given, so nothing changed.",
+    "description": "The person refused Chrome's prompt."
+  },
+  "ownSiteFailed": {
+    "message": "The site could not be switched on.",
+    "description": "Any other failure."
+  },
+  "ownSiteOnNow": {
+    "message": "On. FTM will check the next pages of this site by itself.",
+    "description": "Read after switching on."
+  },
+  "ownSiteNever_bank": {
+    "message": "FTM never offers to run by itself on banks’ sites.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_payment": {
+    "message": "FTM never offers to run by itself on payment services.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_mail": {
+    "message": "FTM never offers to run by itself in e-mail.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_health": {
+    "message": "FTM never offers to run by itself on e-health sites.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_state": {
+    "message": "FTM never offers to run by itself on state e-services, where you handle your personal affairs.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_school": {
+    "message": "FTM never offers to run by itself in school diaries.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_signin": {
+    "message": "FTM never offers to run by itself on sign-in and e-signature sites.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_password": {
+    "message": "FTM never offers to run by itself in password managers.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_ftm": {
+    "message": "On FTM’s own sites the extension has nothing to add.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNote": {
+    "message": "FTM runs automatically on $SITE$, as you chose, and reads the page’s content, not its header, menus and footer. To check the whole page, click the FTM icon.",
+    "description": "Under the summary on an own site.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "settingsOwnSites": {
+    "message": "Your sites",
+    "description": "Settings: own automatic sites."
+  },
+  "settingsOwnSitesEmpty": {
+    "message": "None yet. Add a site with “Always run” above the list, once FTM has checked one of its pages.",
+    "description": "Settings: no own sites."
+  },
+  "settingsOwnSitesCount": {
+    "message": "$COUNT$ of 50",
+    "description": "Settings: how many own sites.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "settingsOwnSiteRemove": {
+    "message": "Remove $HOST$",
+    "description": "Accessible name of the remove button.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "settingsOwnSitesLocked": {
+    "message": "The list is kept; it can be switched on again with Monitor and higher.",
+    "description": "Settings: own sites without the entitlement."
+  },
+  "changeType_legal_entity": {
+    "message": "Company details",
+    "description": "Change type \"legal_entity\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_legal_status": {
+    "message": "Legal status",
+    "description": "Change type \"legal_status\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_registered_address": {
+    "message": "Registered address",
+    "description": "Change type \"registered_address\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_activities": {
+    "message": "Activities and restrictions",
+    "description": "Change type \"activities\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_capital": {
+    "message": "Capital and controlling interests",
+    "description": "Change type \"capital\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_directors": {
+    "message": "Officers and board members",
+    "description": "Change type \"directors\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_ownership": {
+    "message": "Members and shareholders",
+    "description": "Change type \"ownership\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_beneficial_owners": {
+    "message": "Beneficial owners",
+    "description": "Change type \"beneficial_owners\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_representatives": {
+    "message": "Representatives",
+    "description": "Change type \"representatives\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_procurations": {
+    "message": "Procurations and procurists",
+    "description": "Change type \"procurations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_insolvency": {
+    "message": "Insolvency proceedings",
+    "description": "Change type \"insolvency\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_sanctions": {
+    "message": "Sanctions",
+    "description": "Change type \"sanctions\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_securing_measures": {
+    "message": "Securing measures",
+    "description": "Change type \"securing_measures\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_reorganizations": {
+    "message": "Reorganizations",
+    "description": "Change type \"reorganizations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_liquidations": {
+    "message": "Liquidations",
+    "description": "Change type \"liquidations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_branches": {
+    "message": "Branches and parent entities",
+    "description": "Change type \"branches\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_financial_report": {
+    "message": "New financial reports",
+    "description": "Change type \"financial_report\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_notices": {
+    "message": "Other registry notices",
+    "description": "Change type \"notices\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_vat_status": {
+    "message": "VAT payer status",
+    "description": "Change type \"vat_status\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_taxpayer_rating": {
+    "message": "Taxpayer rating",
+    "description": "Change type \"taxpayer_rating\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_activity_suspensions": {
+    "message": "Economic activity suspensions",
+    "description": "Change type \"activity_suspensions\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_public_benefit": {
+    "message": "Public-benefit status",
+    "description": "Change type \"public_benefit\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_tax_payments": {
+    "message": "Taxes paid and employees (quarterly)",
+    "description": "Change type \"tax_payments\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_nace_activities": {
+    "message": "CSP activities (NACE)",
+    "description": "Change type \"nace_activities\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_procurement": {
+    "message": "Public procurement",
+    "description": "Change type \"procurement\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_commercial_pledges": {
+    "message": "Commercial pledges",
+    "description": "Change type \"commercial_pledges\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_insolvency_events": {
+    "message": "Insolvency case events",
+    "description": "Change type \"insolvency_events\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_filed_documents": {
+    "message": "Filed documents",
+    "description": "Change type \"filed_documents\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeTypeOther": {
+    "message": "Other change",
+    "description": "Change type the extension has no label for."
+  }
+}

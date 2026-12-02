@@ -1,0 +1,1114 @@
+{
+  "extName": {
+    "message": "FTM — Latvijas uzņēmumu pārbaude",
+    "description": "Extension name in the store and in Chrome."
+  },
+  "extDescription": {
+    "message": "Atpazīst Latvijas uzņēmumus lapā, ko lasāt, un parāda statusu, adresi, gada pārskata rādītājus un nodokļus.",
+    "description": "Store and Chrome description, at most 132 characters."
+  },
+  "actionTitle": {
+    "message": "FTM: atrast uzņēmumus šajā lapā",
+    "description": "Tooltip of the toolbar icon."
+  },
+  "actionTitleCount_one": {
+    "message": "FTM: šajā lapā $COUNT$ uzņēmums",
+    "description": "Tooltip of the toolbar icon with a count (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "actionTitleCount_other": {
+    "message": "FTM: šajā lapā $COUNT$ uzņēmumi",
+    "description": "Tooltip of the toolbar icon with a count (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "menuSearch": {
+    "message": "Meklēt FTM",
+    "description": "Right-click menu item for selected text."
+  },
+  "regcodeLabel": {
+    "message": "Reģ. nr.",
+    "description": "Before a registration number on the card."
+  },
+  "address": {
+    "message": "Adrese",
+    "description": "Card: address label."
+  },
+  "industry": {
+    "message": "Nozare",
+    "description": "Card: industry label."
+  },
+  "statusRegistered": {
+    "message": "Reģistrēts",
+    "description": "Card: active company, no date known."
+  },
+  "statusRegisteredOn": {
+    "message": "Reģistrēts $DATE$",
+    "description": "Card: active company with its registration date.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "08.10.1991."
+      }
+    }
+  },
+  "statusRemoved": {
+    "message": "Izslēgts no reģistra",
+    "description": "Card: removed company, no date known."
+  },
+  "statusRemovedOn": {
+    "message": "Izslēgts no reģistra $DATE$",
+    "description": "Card: removed company with the date.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "08.10.1991."
+      }
+    }
+  },
+  "annualReport": {
+    "message": "Gada pārskats",
+    "description": "Card: financial section heading, followed by the year."
+  },
+  "revenue": {
+    "message": "Neto apgrozījums",
+    "description": "Card figure."
+  },
+  "netProfit": {
+    "message": "Peļņa pēc nodokļiem",
+    "description": "Card figure; a loss is shown as a negative amount."
+  },
+  "totalAssets": {
+    "message": "Aktīvi kopā",
+    "description": "Card figure."
+  },
+  "equity": {
+    "message": "Pašu kapitāls",
+    "description": "Card figure."
+  },
+  "employees": {
+    "message": "Darbinieki",
+    "description": "Card figure: average employees in the annual report."
+  },
+  "netMargin": {
+    "message": "Neto peļņas marža",
+    "description": "Card ratio."
+  },
+  "roe": {
+    "message": "Pašu kapitāla atdeve (ROE)",
+    "description": "Card ratio."
+  },
+  "equityRatio": {
+    "message": "Pašu kapitāla īpatsvars",
+    "description": "Card ratio."
+  },
+  "currentRatio": {
+    "message": "Tekošās likviditātes koeficients",
+    "description": "Card ratio."
+  },
+  "qualityNote": {
+    "message": "$YEAR$. gada pārskata summas, visticamāk, iesniegtas citā noapaļošanas vienībā (piemēram, tūkstošos eiro, nevis eiro), tāpēc šeit tās nav rādītas.",
+    "description": "Card: note in place of amounts whose unit is in doubt.",
+    "placeholders": {
+      "year": {
+        "content": "$1",
+        "example": "2025"
+      }
+    }
+  },
+  "qualityLink": {
+    "message": "Skatīt uzņēmuma lapā",
+    "description": "Card: link after the quality note."
+  },
+  "taxesPaid": {
+    "message": "Samaksātie nodokļi",
+    "description": "Card: tax section heading, followed by the year."
+  },
+  "vidEmployees": {
+    "message": "Darbinieki (VID): $COUNT$",
+    "description": "Card: VID's average employees, shown when the annual report has none.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "cardLoading": {
+    "message": "Ielādē finanšu rādītājus…",
+    "description": "Card: while the card endpoint answers."
+  },
+  "cardRateLimited": {
+    "message": "Pārāk daudz pieprasījumu. Mēģiniet vēlreiz vēlāk.",
+    "description": "Card error."
+  },
+  "cardRateLimitedUntil": {
+    "message": "Pārāk daudz pieprasījumu. Mēģiniet vēlreiz $AFTER$.",
+    "description": "Card error; AFTER is \"pēc 2 minūtēm\" / \"in 2 minutes\".",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "cardNotFound": {
+    "message": "FTM nav šī uzņēmuma kartītes.",
+    "description": "Card error: 404."
+  },
+  "cardUnavailable": {
+    "message": "FTM īslaicīgi nav pieejams, rādītājus neizdevās ielādēt.",
+    "description": "Card error: 503, 500 or no connection."
+  },
+  "cardError": {
+    "message": "Rādītājus neizdevās ielādēt.",
+    "description": "Card error: anything else."
+  },
+  "openInFtm": {
+    "message": "Atvērt FTM",
+    "description": "Card action: the company page."
+  },
+  "monitor": {
+    "message": "Monitorēt",
+    "description": "Card action: start monitoring on ftm.lv."
+  },
+  "monitored": {
+    "message": "Monitorēts",
+    "description": "Card and panel: the workspace monitors this company individually."
+  },
+  "monitoredGroup": {
+    "message": "Monitorēts grupā",
+    "description": "Card and panel: monitored only through a monitoring group."
+  },
+  "monitorStarting": {
+    "message": "Sāk monitoringu…",
+    "description": "Card: while Monitor is being saved."
+  },
+  "monitorStop": {
+    "message": "Pārtraukt monitoringu",
+    "description": "Card: stop individual monitoring."
+  },
+  "monitorStopShort": {
+    "message": "Pārtraukt",
+    "description": "Card: the visible label of the stop button beside \"Monitored\"; its accessible name is monitorStopNamed."
+  },
+  "monitorStopNamed": {
+    "message": "Pārtraukt monitoringu: $NAME$",
+    "description": "Accessible name of the stop button.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "AS \"Latvenergo\""
+      }
+    }
+  },
+  "monitorStopping": {
+    "message": "Pārtrauc…",
+    "description": "Card: while Stop is being saved."
+  },
+  "monitorStopped": {
+    "message": "Monitorings pārtraukts.",
+    "description": "Read by screen readers after Stop."
+  },
+  "monitorGroupNote": {
+    "message": "To monitorē jūsu darbvietas grupa, ko pārvalda FTM vietnē.",
+    "description": "Card: under a company monitored through a group."
+  },
+  "manageOnFtm": {
+    "message": "Pārvaldīt FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "monitorLimit_one": {
+    "message": "Jūsu plānā var monitorēt $COUNT$ uzņēmumu, un tas jau ir izmantots.",
+    "description": "Card: 409 limit_reached (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "monitorLimit_other": {
+    "message": "Jūsu plānā var monitorēt $COUNT$ uzņēmumus, un visi jau ir izmantoti.",
+    "description": "Card: 409 limit_reached (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "monitorLimitNoNumber": {
+    "message": "Jūsu plāna monitoringa limits ir izmantots.",
+    "description": "Card: 409 limit_reached without the allowance."
+  },
+  "seePlans": {
+    "message": "Skatīt plānus",
+    "description": "Link to the plans page."
+  },
+  "monitorByGroup": {
+    "message": "Šo uzņēmumu monitorē grupa; to var mainīt FTM vietnē.",
+    "description": "Card: 409 monitored_by_group after Stop."
+  },
+  "monitorRateLimited": {
+    "message": "Pārāk daudz pieprasījumu; monitorings netika mainīts. Mēģiniet vēlāk.",
+    "description": "Card: 429."
+  },
+  "monitorRateLimitedAfter": {
+    "message": "Pārāk daudz pieprasījumu; monitorings netika mainīts. Mēģiniet vēlreiz $AFTER$.",
+    "description": "Card: 429 with the wait.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "monitorUnavailable": {
+    "message": "FTM īslaicīgi nav pieejams; monitorings netika mainīts.",
+    "description": "Card: 5xx or no connection."
+  },
+  "monitorSignedOut": {
+    "message": "Pieteikšanās FTM ir beigusies; monitorings netika mainīts.",
+    "description": "Card: the session ended during the click."
+  },
+  "monitorForbidden": {
+    "message": "Jūsu loma šajā darbvietā neļauj mainīt monitoringu.",
+    "description": "Card: 403 forbidden."
+  },
+  "monitorNotFound": {
+    "message": "FTM šo uzņēmumu neatrod.",
+    "description": "Card: 404."
+  },
+  "monitorError": {
+    "message": "Monitoringu neizdevās mainīt. Mēģiniet vēlreiz.",
+    "description": "Card: any other error."
+  },
+  "opensNewTab": {
+    "message": "atveras jaunā cilnē",
+    "description": "Read by screen readers after a link."
+  },
+  "panelTitle": {
+    "message": "Uzņēmumi šajā lapā",
+    "description": "Side panel heading."
+  },
+  "searchLabel": {
+    "message": "Meklēt FTM",
+    "description": "Label of the search field."
+  },
+  "searchPlaceholder": {
+    "message": "Numurs vai SIA „Nosaukums”",
+    "description": "Search field placeholder."
+  },
+  "searchButton": {
+    "message": "Meklēt",
+    "description": "Search button."
+  },
+  "searchHint": {
+    "message": "Reģistrācijas numuru vai juridisko formu ar nosaukumu atrod uzreiz; citu tekstu, arī personas vārdu, meklē ftm.lv.",
+    "description": "Under the search field."
+  },
+  "lookupTitle": {
+    "message": "Meklēšanas rezultāts",
+    "description": "Heading of the search result box."
+  },
+  "lookupClose": {
+    "message": "Aizvērt meklēšanas rezultātu",
+    "description": "Accessible name of the close button."
+  },
+  "lookupBusy": {
+    "message": "Meklē „$QUERY$”…",
+    "description": "While a search runs.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "lookupNotFound": {
+    "message": "Reģistrā nav uzņēmuma ar šādu numuru vai nosaukumu. „$QUERY$” atvērts FTM meklēšanā jaunā cilnē.",
+    "description": "Search result: not a known company.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "lookupOpened": {
+    "message": "„$QUERY$” atvērts FTM meklēšanā jaunā cilnē.",
+    "description": "Search result: plain text went to the FTM search.",
+    "placeholders": {
+      "query": {
+        "content": "$1",
+        "example": "Rimi"
+      }
+    }
+  },
+  "summaryCount_one": {
+    "message": "Šajā lapā atrasts $COUNT$ uzņēmums",
+    "description": "Panel summary (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "summaryCount_other": {
+    "message": "Šajā lapā atrasti $COUNT$ uzņēmumi",
+    "description": "Panel summary (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "summaryNoneExact": {
+    "message": "Neviens uzņēmums nav atrasts viennozīmīgi",
+    "description": "Panel summary when only names shared by several companies were found."
+  },
+  "autoOnNote": {
+    "message": "Vietnē $SITE$ FTM darbojas automātiski.",
+    "description": "Under the summary on an automatic site.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "autoContentNote": {
+    "message": "Vietnē $SITE$ FTM darbojas automātiski un lasa lapas saturu, bez tās galvenes, izvēlnēm un kājenes. Lai pārbaudītu visu lapu, noklikšķiniet uz FTM ikonas.",
+    "description": "Under the summary on an automatic site, when only the content was read.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "truncatedNote": {
+    "message": "Lapa ir ļoti gara vai tajā minēts ļoti daudz uzņēmumu; parādīti pirmie atrastie.",
+    "description": "Notice when the detector hit a limit."
+  },
+  "groupPage": {
+    "message": "Atpazīti lapā",
+    "description": "Group heading: underlined companies."
+  },
+  "groupMentioned": {
+    "message": "Vēl minēti",
+    "description": "Group heading: names without quotes answered exact."
+  },
+  "groupMentionedNote": {
+    "message": "Nosaukumi bez pēdiņām; tekstā tie netiek pasvītroti.",
+    "description": "Under the \"also mentioned\" heading."
+  },
+  "groupRemoved": {
+    "message": "Izslēgti no reģistra",
+    "description": "Group heading: names matching a removed company."
+  },
+  "groupRemovedNote": {
+    "message": "Nosaukums sakrīt ar uzņēmumu, kas vairs nav reģistrā.",
+    "description": "Under the \"removed\" heading."
+  },
+  "groupAmbiguous": {
+    "message": "Vairāki ar šo nosaukumu",
+    "description": "Group heading: names several companies have."
+  },
+  "groupSite": {
+    "message": "Šī vietne",
+    "description": "Group heading: companies named only in the site's header, menus or footer."
+  },
+  "groupSiteNote": {
+    "message": "Nosaukti tikai vietnes galvenē, izvēlnēs vai kājenē, nevis lapas saturā.",
+    "description": "Under the \"this website\" heading."
+  },
+  "ambiguousCount_one": {
+    "message": "$COUNT$ uzņēmums ar šo nosaukumu",
+    "description": "Row text (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "ambiguousCount_other": {
+    "message": "$COUNT$ uzņēmumi ar šo nosaukumu",
+    "description": "Row text (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "searchInFtm": {
+    "message": "Meklēt FTM",
+    "description": "Link to the FTM search."
+  },
+  "mentions_one": {
+    "message": "minēts $COUNT$ reizi",
+    "description": "Row: how often the company is on the page (singular form; shown from 2 up).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mentions_other": {
+    "message": "minēts $COUNT$ reizes",
+    "description": "Row: how often the company is on the page (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "showOnPage": {
+    "message": "Rādīt lapā",
+    "description": "Button that scrolls to the first underline."
+  },
+  "notScannedTitle": {
+    "message": "Šī lapa vēl nav pārbaudīta",
+    "description": "Panel state."
+  },
+  "notScannedText": {
+    "message": "Noklikšķiniet uz FTM ikonas rīkjoslā, un FTM atradīs uzņēmumus šajā lapā. Ja ikona nav redzama, tā ir paplašinājumu izvēlnē (puzles ikona).",
+    "description": "Panel state."
+  },
+  "notScannedSearch": {
+    "message": "Uzņēmumu var arī meklēt augšā vai iezīmēt tekstu lapā un labā klikšķa izvēlnē izvēlēties „Meklēt FTM”.",
+    "description": "Panel state."
+  },
+  "unreadableTitle": {
+    "message": "Šo lapu FTM nevar pārbaudīt",
+    "description": "Panel state: browser pages, the Web Store."
+  },
+  "unreadableText": {
+    "message": "Pārlūks neļauj paplašinājumiem lasīt savas lapas un Chrome Web Store. Uzņēmumu var atrast ar meklēšanu augšā.",
+    "description": "Panel state."
+  },
+  "autoOffTitle": {
+    "message": "Automātiskā pārbaude vietnē $SITE$ ir izslēgta",
+    "description": "Panel state.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "db.lv"
+      }
+    }
+  },
+  "autoOffText": {
+    "message": "Noklikšķiniet uz FTM ikonas, lai pārbaudītu šo lapu, vai ieslēdziet vietni iestatījumos.",
+    "description": "Panel state."
+  },
+  "scanningTitle": {
+    "message": "Meklē uzņēmumus…",
+    "description": "Panel state."
+  },
+  "emptyTitle": {
+    "message": "Šajā lapā uzņēmumi nav atrasti",
+    "description": "Panel state."
+  },
+  "emptyContentTitle": {
+    "message": "Lapas saturā uzņēmumi nav atrasti",
+    "description": "Panel state: nothing in the content, but a company in the site's header, menus or footer (listed below)."
+  },
+  "emptyText": {
+    "message": "FTM atpazīst Latvijas uzņēmumu, ja tekstā ir:",
+    "description": "Panel state, followed by three examples."
+  },
+  "emptyExampleCode": {
+    "message": "reģistrācijas numurs, piemēram, 40003032949",
+    "description": "Example."
+  },
+  "emptyExampleQuoted": {
+    "message": "juridiskā forma un nosaukums pēdiņās: SIA „Nosaukums”",
+    "description": "Example."
+  },
+  "emptyExampleAfter": {
+    "message": "nosaukums pēdiņās un forma aiz tā: „Nosaukums” AS",
+    "description": "Example."
+  },
+  "emptySearch": {
+    "message": "Zīmolus bez juridiskās formas (piemēram, airBaltic) FTM neatpazīst, bet tos var meklēt.",
+    "description": "Panel state."
+  },
+  "emptySearchButton": {
+    "message": "Meklēt uzņēmumu",
+    "description": "Button that moves to the search field."
+  },
+  "errorRateLimitedTitle": {
+    "message": "Pārāk daudz pieprasījumu",
+    "description": "Panel error title: 429."
+  },
+  "errorRateLimited": {
+    "message": "FTM no jūsu tīkla saņēmis pārāk daudz pieprasījumu. Mēģiniet vēlreiz vēlāk.",
+    "description": "Panel error: 429 without a time."
+  },
+  "errorRateLimitedAfter": {
+    "message": "FTM no jūsu tīkla saņēmis pārāk daudz pieprasījumu. Mēģiniet vēlreiz $AFTER$.",
+    "description": "Panel error: 429.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "errorUnavailableTitle": {
+    "message": "FTM īslaicīgi nav pieejams",
+    "description": "Panel error title: 503, 500."
+  },
+  "errorUnavailable": {
+    "message": "Uzņēmumus šobrīd nevar pārbaudīt. Mēģiniet vēlreiz pēc brīža.",
+    "description": "Panel error."
+  },
+  "errorUnavailableAfter": {
+    "message": "Uzņēmumus šobrīd nevar pārbaudīt. Mēģiniet vēlreiz $AFTER$.",
+    "description": "Panel error.",
+    "placeholders": {
+      "after": {
+        "content": "$1",
+        "example": "in 2 minutes"
+      }
+    }
+  },
+  "errorNamesUnavailable": {
+    "message": "Uzņēmumu nosaukumus FTM īslaicīgi nevar pārbaudīt; reģistrācijas numurus var.",
+    "description": "Panel notice: 503 name_lookup_unavailable."
+  },
+  "errorNetworkTitle": {
+    "message": "Nevar sazināties ar FTM",
+    "description": "Panel error title: no connection."
+  },
+  "errorNetwork": {
+    "message": "Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.",
+    "description": "Panel error."
+  },
+  "errorGeneric": {
+    "message": "Kaut kas nogāja greizi. Mēģiniet vēlreiz.",
+    "description": "Panel error: anything else."
+  },
+  "tryAgain": {
+    "message": "Mēģināt vēlreiz",
+    "description": "Button."
+  },
+  "settingsTitle": {
+    "message": "Iestatījumi",
+    "description": "Settings section."
+  },
+  "settingsLanguage": {
+    "message": "Valoda",
+    "description": "Settings: language."
+  },
+  "settingsPage": {
+    "message": "Lapās",
+    "description": "Settings: page marks."
+  },
+  "settingsUnderline": {
+    "message": "Pasvītrot atpazītos uzņēmumus",
+    "description": "Settings: underline on or off."
+  },
+  "settingsMarkMonitored": {
+    "message": "Vietnēs, kurās FTM darbojas automātiski, atzīmēt monitorētos uzņēmumus ar zaļu nepārtrauktu līniju",
+    "description": "Settings, signed in: the monitored underline."
+  },
+  "settingsMarkMonitoredHint": {
+    "message": "Lapas skripti šo līniju var redzēt, tāpēc tā tiek zīmēta tikai tur. Citās lapās to, kurus uzņēmumus monitorējat, rāda tikai kartīte un šis panelis.",
+    "description": "Settings: under the monitored-mark checkbox."
+  },
+  "settingsAuto": {
+    "message": "Darbojas automātiski",
+    "description": "Settings: automatic sites."
+  },
+  "settingsAutoHint": {
+    "message": "Citās lapās FTM uzņēmumus meklē tikai pēc klikšķa uz FTM ikonas.",
+    "description": "Settings hint."
+  },
+  "privacyLine": {
+    "message": "Uz FTM tiek sūtīti tikai lapā atrastie uzņēmumu numuri un nosaukumi, nekad lapas adrese vai tās teksts.",
+    "description": "Privacy line at the bottom of the panel."
+  },
+  "privacyLink": {
+    "message": "Privātums",
+    "description": "Link to the privacy notice."
+  },
+  "privacySignedInTitle": {
+    "message": "Kas tiek sūtīts pēc pieteikšanās",
+    "description": "Signed in: the summary of the privacy details under the privacy line."
+  },
+  "privacySignedIn1": {
+    "message": "Lapā atrastie uzņēmumu numuri un nosaukumi tiek sūtīti tieši tāpat kā bez konta: bez pilnvaras, neko nepievienojot.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn2": {
+    "message": "Darbvietas monitorētie uzņēmumi tiek saņemti vienā sarakstā un salīdzināti šajā pārlūkā, tāpēc FTM neuzzina, kuras lapas lasāt.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn3": {
+    "message": "Ar jūsu kontu tiek nosūtīts tikai tā uzņēmuma numurs, kuru sākat vai pārtraucat monitorēt.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedInCheck": {
+    "message": "Kamēr panelis ir atvērts un jūs lietojat pārlūku, tas aptuveni ik pēc 20 sekundēm pārbauda jūsu pieteikšanos FTM: tiek sūtīta tikai pati pieteikšanās, nekas par lapām, kuras lasāt.",
+    "description": "Privacy details, signed in: the open panel's account check."
+  },
+  "privacySignedIn4": {
+    "message": "Pieteikšanās, konta dati un monitoringa saraksts tiek glabāti šajā pārlūkā, tīmekļa lapām nepieejami, un, izrakstoties, tiek izdzēsti.",
+    "description": "Privacy details, signed in."
+  },
+  "privacySignedIn5": {
+    "message": "Vietnēs, kur FTM darbojas automātiski, lapas skripti var redzēt zaļo līniju zem monitorētajiem uzņēmumiem; to var izslēgt iestatījumos.",
+    "description": "Privacy details, signed in."
+  },
+  "accountTitle": {
+    "message": "FTM konts",
+    "description": "Panel section heading."
+  },
+  "signInWhy1": {
+    "message": "Piesakieties, lai monitorētu uzņēmumus tieši no kartītes un redzētu, kurus jau monitorējat.",
+    "description": "Signed out, first line of what signing in adds."
+  },
+  "signInWhy2": {
+    "message": "Ar plānu Monitor un augstāku arī to jaunākās izmaiņas un jūsu pašu vietnes, kurās FTM darbojas automātiski.",
+    "description": "Signed out, second line."
+  },
+  "signIn": {
+    "message": "Pieteikties",
+    "description": "Button (the website's word)."
+  },
+  "signingIn": {
+    "message": "Pabeidziet pieteikšanos FTM logā…",
+    "description": "While Chrome's sign-in window is open."
+  },
+  "signOut": {
+    "message": "Izrakstīties",
+    "description": "Button (the website's word)."
+  },
+  "signingOut": {
+    "message": "Izrakstās…",
+    "description": "While signing out."
+  },
+  "noticeCancelled": {
+    "message": "Pieteikšanās atcelta: logs tika aizvērts, pirms tā beidzās.",
+    "description": "Notice: the person closed the sign-in window."
+  },
+  "noticeDenied": {
+    "message": "Piekļuve netika atļauta, tāpēc nekas netika pievienots.",
+    "description": "Notice: refused on the consent page."
+  },
+  "noticeUnavailable": {
+    "message": "FTM nav sasniedzams. Mēģiniet pieteikties vēlreiz pēc brīža.",
+    "description": "Notice: FTM did not answer during sign-in."
+  },
+  "noticeError": {
+    "message": "Pieteikšanās netika pabeigta. Mēģiniet vēlreiz.",
+    "description": "Notice: any other sign-in failure."
+  },
+  "noticeRevoked": {
+    "message": "Pieteikšanās ir beigusies: savienojums tika noņemts FTM vietnē vai vairs nav derīgs.",
+    "description": "Notice: token revoked or expired."
+  },
+  "noticeAccessLost": {
+    "message": "Pieteikšanās ir beigusies: jūsu kontam vairs nav piekļuves šai darbvietai.",
+    "description": "Notice: 403 workspace_access_lost."
+  },
+  "noticeSignedOut": {
+    "message": "Jūs esat izrakstījies no FTM šajā pārlūkā.",
+    "description": "Notice: after the person's own sign-out."
+  },
+  "dismiss": {
+    "message": "Aizvērt paziņojumu",
+    "description": "Accessible name of a notice's close button."
+  },
+  "accountWorkspace": {
+    "message": "Darbvieta",
+    "description": "Account: label."
+  },
+  "accountPlan": {
+    "message": "Plāns",
+    "description": "Account: label."
+  },
+  "planFree": {
+    "message": "Bezmaksas",
+    "description": "The free plan's name, as the website writes it (billing.planNames.free); FTM sends the English \"Free\"."
+  },
+  "accountMonitored": {
+    "message": "Monitorēti",
+    "description": "Account: label of the allowance used."
+  },
+  "accountUsage": {
+    "message": "$USED$ no $LIMIT$ uzņēmumiem",
+    "description": "Account: allowance used.",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12"
+      },
+      "limit": {
+        "content": "$2",
+        "example": "250"
+      }
+    }
+  },
+  "accountUsageUnlimited_one": {
+    "message": "$COUNT$ uzņēmums, bez limita",
+    "description": "Account: no allowance (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "accountUsageUnlimited_other": {
+    "message": "$COUNT$ uzņēmumi, bez limita",
+    "description": "Account: no allowance (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "accountReadOnly": {
+    "message": "Jūsu loma šajā darbvietā ļauj redzēt monitoringu, bet ne to mainīt.",
+    "description": "Account: a member without monitoring rights."
+  },
+  "accountNoMonitoring": {
+    "message": "Jūsu loma šajā darbvietā neļauj redzēt tās monitoringu.",
+    "description": "Account: a member who may not see monitoring (me.monitoring is null)."
+  },
+  "monitorPlanRequired": {
+    "message": "Darbvietas plānā monitorings nav iekļauts.",
+    "description": "Card: 403 plan_required on Monitor or Stop."
+  },
+  "accountProblem": {
+    "message": "FTM īslaicīgi nav sasniedzams; šeit redzamais var nebūt jaunākais.",
+    "description": "Account: refresh failed."
+  },
+  "accountManage": {
+    "message": "Monitorings FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "accountConnected": {
+    "message": "Savienojums ir redzams FTM konta lapā pie pievienotajām lietotnēm; tur to var arī atvienot.",
+    "description": "Account: where the grant shows on the website."
+  },
+  "accountPage": {
+    "message": "Konta lapa",
+    "description": "Link to the account page."
+  },
+  "changesTitle": {
+    "message": "Izmaiņas monitorētajos uzņēmumos",
+    "description": "Panel section heading."
+  },
+  "changesNew_one": {
+    "message": "$COUNT$ jauna",
+    "description": "Unseen changes (singular form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "changesNew_other": {
+    "message": "$COUNT$ jaunas",
+    "description": "Unseen changes (plural form).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "changesNewMore": {
+    "message": "$COUNT$+ jaunas",
+    "description": "Unseen changes when there may be more than were fetched.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "20"
+      }
+    }
+  },
+  "changesNewLabel": {
+    "message": "jauna",
+    "description": "Tag on an unseen change."
+  },
+  "changesEmpty": {
+    "message": "Pagaidām izmaiņu nav. FTM paziņo tikai par jaunām izmaiņām pēc monitoringa sākuma.",
+    "description": "Changes: none."
+  },
+  "changesLoading": {
+    "message": "Ielādē izmaiņas…",
+    "description": "Changes: loading."
+  },
+  "changesFailed": {
+    "message": "Izmaiņas neizdevās ielādēt. Tās būs redzamas, kad FTM atkal būs pieejams.",
+    "description": "Changes: error."
+  },
+  "changesAll": {
+    "message": "Visas izmaiņas FTM",
+    "description": "Link to the website's monitoring page."
+  },
+  "changesDetected": {
+    "message": "Konstatēts $WHEN$",
+    "description": "When FTM found the change, Riga time.",
+    "placeholders": {
+      "when": {
+        "content": "$1",
+        "example": "1 Dec 2026, 09:30"
+      }
+    }
+  },
+  "changesLocked": {
+    "message": "Izmaiņas jūsu monitorētajos uzņēmumos šeit ir pieejamas ar plānu Monitor un augstāku.",
+    "description": "Free plan: one quiet line instead of the changes."
+  },
+  "ownSiteTitle": {
+    "message": "Vienmēr darboties vietnē $HOST$",
+    "description": "Switch for the current site.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "ownSiteHint": {
+    "message": "FTM pats pārbaudīs katru šīs vietnes lapu (tās saturu, bez galvenes, izvēlnēm un kājenes). Ieslēdzot Chrome lūgs atļauju tieši šai vietnei.",
+    "description": "Under the switch."
+  },
+  "ownSiteLocked": {
+    "message": "Jūsu pašu automātiskās vietnes ir pieejamas ar plānu Monitor un augstāku.",
+    "description": "Free plan: under the locked switch."
+  },
+  "ownSiteFull": {
+    "message": "Jums jau ir 50 vietnes. Lai pievienotu šo, noņemiet kādu iestatījumos.",
+    "description": "The cap is reached."
+  },
+  "ownSiteRefused": {
+    "message": "Chrome atļauja netika dota, tāpēc nekas netika mainīts.",
+    "description": "The person refused Chrome's prompt."
+  },
+  "ownSiteFailed": {
+    "message": "Vietni neizdevās ieslēgt.",
+    "description": "Any other failure."
+  },
+  "ownSiteOnNow": {
+    "message": "Ieslēgts. Nākamās šīs vietnes lapas FTM pārbaudīs automātiski.",
+    "description": "Read after switching on."
+  },
+  "ownSiteNever_bank": {
+    "message": "Bankās FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_payment": {
+    "message": "Maksājumu pakalpojumos FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_mail": {
+    "message": "E-pastā FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_health": {
+    "message": "E-veselības vietnēs FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_state": {
+    "message": "Valsts e-pakalpojumos, kur kārtojat savas personiskās lietas, FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_school": {
+    "message": "Skolu e-dienasgrāmatās FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_signin": {
+    "message": "Pieteikšanās un e-paraksta vietnēs FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_password": {
+    "message": "Paroļu pārvaldniekos FTM nekad nepiedāvā darboties automātiski.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNever_ftm": {
+    "message": "FTM vietnēs paplašinājumam nav ko pievienot.",
+    "description": "Never-offered site: why."
+  },
+  "ownSiteNote": {
+    "message": "Vietnē $SITE$ FTM darbojas automātiski pēc jūsu izvēles un lasa lapas saturu, bez tās galvenes, izvēlnēm un kājenes. Lai pārbaudītu visu lapu, noklikšķiniet uz FTM ikonas.",
+    "description": "Under the summary on an own site.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "settingsOwnSites": {
+    "message": "Jūsu vietnes",
+    "description": "Settings: own automatic sites."
+  },
+  "settingsOwnSitesEmpty": {
+    "message": "Pagaidām nav. Vietni pievieno ar “Vienmēr darboties” sarakstā augšā, kad FTM ir pārbaudījis tās lapu.",
+    "description": "Settings: no own sites."
+  },
+  "settingsOwnSitesCount": {
+    "message": "$COUNT$ no 50",
+    "description": "Settings: how many own sites.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "settingsOwnSiteRemove": {
+    "message": "Noņemt $HOST$",
+    "description": "Accessible name of the remove button.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.firma.lv"
+      }
+    }
+  },
+  "settingsOwnSitesLocked": {
+    "message": "Saraksts ir saglabāts; to var atkal ieslēgt ar plānu Monitor un augstāku.",
+    "description": "Settings: own sites without the entitlement."
+  },
+  "changeType_legal_entity": {
+    "message": "Uzņēmuma pamatdati",
+    "description": "Change type \"legal_entity\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_legal_status": {
+    "message": "Juridiskais statuss",
+    "description": "Change type \"legal_status\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_registered_address": {
+    "message": "Juridiskā adrese",
+    "description": "Change type \"registered_address\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_activities": {
+    "message": "Darbība un ierobežojumi",
+    "description": "Change type \"activities\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_capital": {
+    "message": "Kapitāls un izšķirošā ietekme",
+    "description": "Change type \"capital\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_directors": {
+    "message": "Amatpersonas un valde",
+    "description": "Change type \"directors\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_ownership": {
+    "message": "Dalībnieki un akcionāri",
+    "description": "Change type \"ownership\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_beneficial_owners": {
+    "message": "Patiesie labuma guvēji",
+    "description": "Change type \"beneficial_owners\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_representatives": {
+    "message": "Pārstāvji",
+    "description": "Change type \"representatives\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_procurations": {
+    "message": "Prokūras un prokūristi",
+    "description": "Change type \"procurations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_insolvency": {
+    "message": "Maksātnespējas procesi",
+    "description": "Change type \"insolvency\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_sanctions": {
+    "message": "Sankcijas",
+    "description": "Change type \"sanctions\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_securing_measures": {
+    "message": "Nodrošinājuma līdzekļi",
+    "description": "Change type \"securing_measures\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_reorganizations": {
+    "message": "Reorganizācijas",
+    "description": "Change type \"reorganizations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_liquidations": {
+    "message": "Likvidācijas",
+    "description": "Change type \"liquidations\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_branches": {
+    "message": "Filiāles un galvenie uzņēmumi",
+    "description": "Change type \"branches\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_financial_report": {
+    "message": "Jauni finanšu pārskati",
+    "description": "Change type \"financial_report\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_notices": {
+    "message": "Citi reģistra paziņojumi",
+    "description": "Change type \"notices\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_vat_status": {
+    "message": "PVN maksātāja statuss",
+    "description": "Change type \"vat_status\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_taxpayer_rating": {
+    "message": "Nodokļu maksātāja reitings",
+    "description": "Change type \"taxpayer_rating\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_activity_suspensions": {
+    "message": "Saimnieciskās darbības apturēšana",
+    "description": "Change type \"activity_suspensions\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_public_benefit": {
+    "message": "Sabiedriskā labuma statuss",
+    "description": "Change type \"public_benefit\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_tax_payments": {
+    "message": "Samaksātie nodokļi un darbinieki (ceturkšņa)",
+    "description": "Change type \"tax_payments\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_nace_activities": {
+    "message": "CSP darbības veidi (NACE)",
+    "description": "Change type \"nace_activities\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_procurement": {
+    "message": "Publiskie iepirkumi",
+    "description": "Change type \"procurement\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_commercial_pledges": {
+    "message": "Komercķīlas",
+    "description": "Change type \"commercial_pledges\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_insolvency_events": {
+    "message": "Maksātnespējas lietas notikumi",
+    "description": "Change type \"insolvency_events\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeType_filed_documents": {
+    "message": "Iesniegtie dokumenti",
+    "description": "Change type \"filed_documents\", as the website names it (ftm.frontend monitoring.types)."
+  },
+  "changeTypeOther": {
+    "message": "Cita izmaiņa",
+    "description": "Change type the extension has no label for."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ftm-extension",
+  "version": "0.1.2",
+  "private": true,
+  "license": "MIT",
+  "description": "FTM browser extension: recognises Latvian companies on web pages and shows what FTM knows about them",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.js all",
+    "build:production": "node tools/build.js production",
+    "build:staging": "node tools/build.js staging",
+    "build:dev": "node tools/build.js dev",
+    "dev-server": "node tools/dev-server.js",
+    "icons": "node tools/make-icons.js",
+    "keys": "node tools/make-key.js",
+    "nace": "node tools/make-nace.js",
+    "test": "node --test",
+    "test:unit": "node --test test/",
+    "test:speed": "node --test test/detect.perf.test.js",
+    "test:browser": "node --test --test-concurrency=1 --test-timeout=600000 test-browser/suite.js test-browser/account.js",
+    "screenshots": "node test-browser/screenshots.js",
+    "screenshots:account": "node test-browser/screenshots-account.js",
+    "check:pages": "node test-browser/real-pages.js",
+    "check:staging": "node test-browser/staging.js",
+    "measure:fetch": "node tools/measure/fetch.js --out .local/fetched --cap 400 --list",
+    "measure:hits": "node tools/measure/run.js hits",
+    "measure:sites": "node tools/measure/run.js sites",
+    "measure:precision": "node tools/measure/run.js precision",
+    "measure:rules": "node tools/measure/run.js rules && node tools/measure/run.js server-rules",
+    "label": "node tools/measure/label.js"
+  },
+  "devDependencies": {
+    "@puppeteer/browsers": "3.3.0",
+    "puppeteer-core": "25.19.0"
+  },
+  "engines": {
+    "node": ">=22.2"
+  }
+}

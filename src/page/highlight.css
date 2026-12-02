@@ -1,0 +1,36 @@
+/* How recognised companies are marked on a page: a quiet dotted underline
+   painted by the browser over the page's own text (CSS Custom Highlight API,
+   no element is added or changed). The blue is readable as a mark on light
+   and on dark pages (4.6:1 on white, 4.5:1 on black). A company the
+   signed-in person's workspace monitors gets a solid green underline instead
+   (4.6:1 on white, 4.5:1 on black): different in style, not only in colour.
+   The card's company gets a light tint while its card is open. Inserted as a stylesheet by Chrome
+   (manifest content_scripts.css, or chrome.scripting.insertCSS after a
+   click); it is not an element of the page. */
+
+::highlight(ftm-company) {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #1f6feb;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+
+::highlight(ftm-monitored) {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-color: #238636;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+
+::highlight(ftm-company-active) {
+  background-color: rgb(31 111 235 / 0.16);
+}
+
+@media (forced-colors: active) {
+  ::highlight(ftm-company),
+  ::highlight(ftm-monitored) {
+    text-decoration-color: Highlight;
+  }
+}

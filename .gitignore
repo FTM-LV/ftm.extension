@@ -1,0 +1,9 @@
+# Local data and tools: register name exports, saved pages, browsers. Never commit.
+.local/
+node_modules/
+dist/
+*.zip
+# Private keys of the dev and staging builds live in .local/keys/; never anywhere else.
+*.pem
+# Labelled snippets quote other publishers' pages: kept locally, not published.
+data/labelled/

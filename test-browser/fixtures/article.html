@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enerģētikas un mazumtirdzniecības uzņēmumu gads — Biznesa ziņas</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1d1d1f; --muted: #5f6368; --rule: #e3e3e3; --accent: #b00020; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #16181d; --fg: #e8eaed; --muted: #9aa0a6; --rule: #2d3036; --accent: #ff6b6b; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.65 Georgia, 'Times New Roman', serif; }
+  header.site { border-bottom: 1px solid var(--rule); padding: 14px 24px; font: 700 20px/1 system-ui, sans-serif; letter-spacing: -0.01em; }
+  header.site span { color: var(--accent); }
+  nav.site { display: flex; gap: 18px; padding: 10px 24px; border-bottom: 1px solid var(--rule); font: 14px system-ui, sans-serif; color: var(--muted); }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 24px 64px; }
+  .kicker { font: 600 13px system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+  h1 { font: 700 36px/1.15 system-ui, sans-serif; letter-spacing: -0.02em; margin: 8px 0 12px; }
+  .lead { font-size: 20px; color: var(--muted); margin: 0 0 20px; }
+  .byline { font: 14px system-ui, sans-serif; color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 16px; margin-bottom: 24px; }
+  blockquote { margin: 24px 0; padding-left: 18px; border-left: 3px solid var(--accent); font-style: italic; }
+  table { border-collapse: collapse; width: 100%; font: 15px system-ui, sans-serif; margin: 20px 0; }
+  td, th { border-bottom: 1px solid var(--rule); padding: 8px 6px; text-align: left; }
+  a { color: inherit; }
+  .note { font: 14px system-ui, sans-serif; color: var(--muted); }
+  footer { max-width: 680px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--rule); font: 13px system-ui, sans-serif; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="site">Biznesa <span>ziņas</span></header>
+<nav class="site"><a>Ekonomika</a><a>Enerģētika</a><a>Tirdzniecība</a><a>Finanses</a></nav>
+<main>
+  <p class="kicker">Enerģētika</p>
+  <h1 id="headline">Lielākie uzņēmumi pērn audzējuši peļņu, bet ne visi</h1>
+  <p class="lead">Elektroenerģijas ražotāji nopelnīja vairāk, mazumtirgotāji cīnās ar izmaksām.</p>
+  <p class="byline">Jana Kalniņa · 2. decembris, 2026</p>
+
+  <p id="p-latvenergo">Valsts enerģētikas uzņēmums AS "Latvenergo" (reģ. nr. 40003032949) pērn palielināja apgrozījumu un peļņu, liecina tā gada pārskats. Grupas investīcijas turpinās saules un vēja parkos.</p>
+
+  <p id="p-rimi">Mazumtirdzniecības ķēdi uztur SIA <b>„Rimi Latvia”</b>, kas šogad atvēra trīs jaunus veikalus. Konkurents <a href="#maxima">"MAXIMA Latvija" SIA</a> paziņoja par cenu samazinājumu piena produktiem.</p>
+
+  <blockquote id="q-bank">“Kreditēšana atgriežas,” uzsver "Swedbank" AS valdes loceklis. Arī AS „Citadele banka” atzīst, ka pieprasījums pēc hipotekārajiem kredītiem aug.</blockquote>
+
+  <p id="p-unquoted">Pasažieru pārvadātājs SIA Lux Express Latvia plāno jaunus maršrutus, savukārt mobilo sakaru operators SIA "BITE Latvija" investē 5G tīklā.</p>
+
+  <p id="p-removed">Tiesvedībā minēta arī SIA "Imperos", bet tās īpašnieki uz jautājumiem neatbildēja. Lauksaimniecības sadaļā aptaujāta ZS "Ozoli".</p>
+
+  <table id="t-companies">
+    <thead><tr><th>Uzņēmums</th><th>Reģ. nr.</th></tr></thead>
+    <tbody>
+      <tr><td>Izdevniecība "Dienas bizness" SIA</td><td>50003118721</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note" id="p-traps">Paziņojums: <span hidden>SIA "Tele2"</span><span style="display:none">AS "Latvijas Gāze"</span>šajā rakstā minētie skaitļi ir no gada pārskatiem. Konta numurs LV80BANK0000435195001.</p>
+  <p id="p-split">Pārvaldnieks ir SIA</p><p id="p-split-2">"Ventspils nafta" iepriekš minēja citus datus.</p>
+  <p id="p-br">AS<br>"Latvijas Balzams" tika minēta tikai garāmejot.</p>
+  <textarea id="f-textarea" aria-label="Komentārs">SIA "Elko Grupa"</textarea>
+  <div id="f-editable" contenteditable="true">AS "Olainfarm"</div>
+  <script>window.__fixture = 'SIA "Elko Grupa" AS "Olainfarm"';</script>
+</main>
+<footer>© 2026 Biznesa ziņas. Visas tiesības aizsargātas.</footer>
+</body>
+</html>
